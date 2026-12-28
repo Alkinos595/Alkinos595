@@ -40,7 +40,7 @@ I mostly work with <b>Godot Engine</b>, and I enjoy blending <b>logic 🔢, crea
 <td width="50%" valign="top">
 
 <h2 align="left">📈 Most Used Languages</h2>
-<img alt="Most used languages" src="https://alkinos-github-readme-stats.vercel.app/api/top-langs/?username=Alkinos595&layout=donut&theme=chartreuse-dark&langs_count=8&hide=makefile,shell&size_weight=0.5&count_weight=0.5" width="100%"/>
+<img alt="Most used languages" src="https://alkinos-github-readme-stats.vercel.app/api/top-langs/?username=Alkinos595&layout=donut&theme=chartreuse-dark&langs_count=8&hide=makefile,shell&size_weight=0.5&count_weight=0.5&hide_title=true" width="100%"/>
 
 <h2 align="left">📊 GitHub Stats</h2>
 <img alt="GitHub stats" src="https://alkinos-github-readme-stats.vercel.app/api?username=Alkinos595&show_icons=true&theme=chartreuse-dark&hide_rank=true&hide_title=true&hide=prs,issues,contribs" width="100%"/>
